@@ -60,7 +60,7 @@
   * **House Rules** page
   * **Dark / Light theme** toggle
 
-**DATABASE**
+## DATABASE
 
 ### PostgreSQL Database (`coworkspace_db.sql`)
 * **6 Normalized Tables:** `plans`, `buildings`, `spaces`, `members`, `payment_cards`, and `bookings` with `PRIMARY KEY`, `FOREIGN KEY` (`ON DELETE CASCADE`), `UNIQUE`, and `CHECK` constraints
