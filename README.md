@@ -15,7 +15,7 @@
 
 ## Features
 
-### Web Application (`index.html`)
+### Web Application (`coworkspace_management.html`)
 * **Authentication & Verification:**
   * Log In / Sign Up screen first, with automatic reset to Log In after logging out
   * Strict name validation (letters only)
