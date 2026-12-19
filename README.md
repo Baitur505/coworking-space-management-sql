@@ -10,14 +10,14 @@
 
 * **Database:** PostgreSQL (`coworkspace_db.sql`)
 * **Database Management & ERD:** pgAdmin4
-* **Frontend:** HTML5, CSS3, Vanilla JavaScript (`coworkspace_management.html`)
+* **Frontend:** HTML5, CSS3, Vanilla JavaScript (`index.html`)
 * **Typography:** Google Fonts (`Plus Jakarta Sans` and `JetBrains Mono`)
 
 ---
 
 ## Features
 
-### Web Application (`coworkspace_management.html`)
+### Web Application (`index.html`)
 * **Authentication & Verification:**
   * Log In / Sign Up screen first, with automatic reset to Log In after logging out
   * Strict name validation (letters only)
@@ -89,7 +89,7 @@ DEALLOCATE safe_member_login;`
 
 | File | Description |
 | :--- | :--- |
-| `coworkspace_management.html` | Complete web application |
+| `index.html` | Complete web application |
 | `coworkspace_db.sql` | PostgreSQL schema, seed data, indexes, and SQL injection defense script |
 | `coworkspace_db_erd.png` | ER diagram screenshot from pgAdmin4 |
 | `README.md` | Project overview, tools, and features |
