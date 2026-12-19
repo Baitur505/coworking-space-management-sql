@@ -76,12 +76,13 @@
 ### SQL Injection Defense
 The login query is protected from SQL injection using a prepared statement that reads the user's input as plain text rather than a command
 
-`PREPARE safe_member_login (VARCHAR) AS
+```sql
+PREPARE safe_member_login (VARCHAR) AS
     SELECT member_id, first_name, last_name, email
     FROM members
     WHERE email = $1;
 EXECUTE safe_member_login(''' OR ''1''=''1');
-DEALLOCATE safe_member_login;`
+DEALLOCATE safe_member_login;```
 
 1. **`PREPARE`:** PostgreSQL parses and compiles the SQL query template before any user input is introduced. The `$1` placeholder strictly tells the database to expect a single data value—never executable SQL code
 2. **`EXECUTE`:** When a malicious payload like `' OR '1'='1` is passed into `$1`, PostgreSQL treats the entire string as a literal email address to search for. Because it cannot alter the logic of query, the attack is completely neutralized
