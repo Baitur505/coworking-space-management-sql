@@ -69,6 +69,10 @@
 * **Seed Data:** Pre-loaded plans, Bishkek buildings, and Floor 1–3 rooms/desks (no fake member accounts)
 * **Performance Indexes:** `idx_bookings_space_date`, `idx_bookings_member_date`, and `idx_spaces_building_floor`
 
+### ER Diagram
+
+![CoworkSpace ER Diagram](er_diagram/coworkspace_db_erd.png)
+
 ### SQL Injection Defense
 The login query is protected from SQL injection using a prepared statement that reads the user's input as plain text rather than a command
 
@@ -98,7 +102,7 @@ DEALLOCATE safe_member_login;`
 
 ## How to Run
 
-1. **Web App:** Double-click `coworkspace_management.html` to open it in any browser.
+1. **Web App:** Double-click `index.html` to open it in any browser.
 
 2. **Database (pgAdmin4):**
    * Create a new database named **`coworkspace_db`**.
