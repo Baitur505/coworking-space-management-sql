@@ -202,9 +202,9 @@ DEALLOCATE safe_member_login;
 
 ## How to Run
 
-1. **Web App:** Double-click `index.html` to open it in any browser.
+1. **Web App:** [Click here to open the web app](https://baitur505.github.io/coworking-space-management-sql/)
 
 2. **Database (pgAdmin4):**
-   * Create a new database named **`coworkspace_db`**.
-   * Open **Query Tool**, paste `coworkspace_db.sql`, and press **`F5`**.
-   * Right-click **`coworkspace_db`** → **ERD For Database** to view the diagram.
+   * Create a new database named **`coworkspace_db`**
+   * Open **Query Tool**, paste `coworkspace_db.sql`, and press **`F5`**
+   * Right-click **`coworkspace_db`**, choose **ERD For Database** to view the diagram
