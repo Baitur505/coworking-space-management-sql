@@ -146,7 +146,6 @@ CREATE INDEX idx_bookings_member_date ON bookings (member_id, booking_date);
 CREATE INDEX idx_spaces_building_floor ON spaces (building_id, floor_number);
 ```
 
-```
 * **Seed Data:** Pre-loaded plans, Bishkek buildings, and Floor 1–3 rooms/desks (no fake member accounts)
 ```sql
 -- Seed data
