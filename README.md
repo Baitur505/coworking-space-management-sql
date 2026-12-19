@@ -200,7 +200,7 @@ DEALLOCATE safe_member_login;
 
 ---
 
-## How to Run
+## How to run it?
 
 1. **Web App:** [Click here to open the web app](https://baitur505.github.io/coworking-space-management-sql/)
 
