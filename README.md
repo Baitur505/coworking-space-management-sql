@@ -82,7 +82,8 @@ PREPARE safe_member_login (VARCHAR) AS
     FROM members
     WHERE email = $1;
 EXECUTE safe_member_login(''' OR ''1''=''1');
-DEALLOCATE safe_member_login;```
+DEALLOCATE safe_member_login;
+```
 
 1. **`PREPARE`:** PostgreSQL parses and compiles the SQL query template before any user input is introduced. The `$1` placeholder strictly tells the database to expect a single data value—never executable SQL code
 2. **`EXECUTE`:** When a malicious payload like `' OR '1'='1` is passed into `$1`, PostgreSQL treats the entire string as a literal email address to search for. Because it cannot alter the logic of query, the attack is completely neutralized
