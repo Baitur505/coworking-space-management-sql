@@ -196,18 +196,19 @@ DEALLOCATE safe_member_login;
 
 | File | Description |
 | :--- | :--- |
-| `index.html` | Complete web application |
-| `coworkspace_db.sql` | PostgreSQL schema, seed data, indexes, and SQL injection defense script |
-| `coworkspace_db_erd.png` | ER diagram screenshot from pgAdmin4 |
+| `index.html` | Web application |
+| `coworkspace_db.sql` | PostgreSQL schema, seed data, performance indexes, and SQL injection defense script |
+| `coworkspace_db_erd.png` | ER diagram |
 | `README.md` | Project overview, tools, and features |
 
 ---
 
 ## How to run it?
 
-1. **Web App:** [Click here to open the web app](https://baitur505.github.io/coworking-space-management-sql/)
+1. **Web Application:** [Click here to open the web application](https://baitur505.github.io/coworking-space-management-sql/)
 
-2. **Database (pgAdmin4):**
+2. **Database:**
+   * Open pgAdmin4
    * Create a new database named **`coworkspace_db`**
-   * Open **Query Tool**, paste `coworkspace_db.sql`, and press **`F5`**
-   * Right-click **`coworkspace_db`**, choose **ERD For Database** to view the diagram
+   * Open **Query Tool**, paste `coworkspace_db.sql`, and execute the script
+   * Right-click **`coworkspace_db`** in the list of databases on your computer, choose **ERD For Database** to view the ER diagram
