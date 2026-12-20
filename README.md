@@ -1,8 +1,8 @@
 # CoworkSpace — Coworking Space Management System
 
-**CoworkSpace** is a coworking space management system designed for two non-existent branches (`142 Chuy Ave` and `88 Manas Ave`) located in Bishkek, Kyrgyzstan (though the used currency is USD). It combines a normalized **PostgreSQL** database with a standalone **HTML/CSS/JavaScript** web app where users can log in or sign up, link a payment card, select a membership plan, and book rooms across several floors of the already mentioned building addresses
+**CoworkSpace** is a coworking space management system designed for two non-existent branches (`142 Chuy Ave` and `88 Manas Ave`) located in Bishkek, Kyrgyzstan (though the used currency is USD). It combines a normalized **PostgreSQL** database with a **HTML/CSS/JS** web application where users can log in or sign up, link a payment card, select a membership plan, and book rooms across several floors of the already mentioned fictional building addresses
 
-*[Click here to open the web app](https://baitur505.github.io/coworking-space-management-sql/)*
+*[Click here to open the web application](https://baitur505.github.io/coworking-space-management-sql/)*
 
 ---
 
@@ -21,9 +21,9 @@
 * **Authentication & Verification:**
   * Log In / Sign Up screen first, with automatic reset to Log In after logging out
   * Strict name validation (letters only)
-  * `MM/DD/YYYY` birthday formatting
+  * MM/DD/YYYY birthday formatting
   * Default password strength meter
-  * Cloudflare anti-bot verification check
+  * *Cloudflare* anti-bot verification check
   * 6-digit Gmail One-time code 2-step verification
   
 * **Membership Plans & Access Control:**
@@ -33,39 +33,42 @@
   * Includes a **confirmation message** before switching active plans
   
 * **Payments & Profile Menu:**
-  * Card linking with `VISA` / `MASTERCARD` detection
+  * Card linking with *VISA / MASTERCARD* detection
   * 16-digit validation
-  * `MM/YY` expiry
+  * MM/YY expiry
   * 3-digit CVV
   * Available funds check.
   * Wallet balance top-up, cash at reception option, and single-decimal dollar formatting
   
 * **Profile Menu:**
-  * Top-right profile dropdown with JPEG/PNG avatar upload
+  * Ability to upload your own profile picture in PNG/JPEG format
   * Personal details
-  * Active plan status and expiry date
-  * Balance summary.
+  * Active plan status and its expiry date
+  * Balance summary
   
 * **Interactive Multi-Week Schedule:**
-  * Two separate branches (**142 Chuy Ave** & **88 Manas Ave**) with rooms on three different floors (Floor 1 - 3)
+  * Two separate branches (*142 Chuy Ave* & *88 Manas Ave*) with rooms on three different floors (Floor 1 - 3)
   * Room feature popovers and a side-by-side comparison option
-  * 1-hour intervals between reserving rooms
+  * One hour intervals between bookings
   * 5% automatic discount** for bookings of 3+ hours straight
-  * 70% of the cost late penalty for being late for more than 15 minutes
-  * 14-day advance booking limit
+  * 70% of the cost late penalty for being late for 15 minutes or more
+  * 14 days in advance booking limit
   * 21 hours/week cap
-  * Automated prevention of overlap booking
-  * Operating hours: **9:00 AM – 9:00 PM** daily (closed **4:00 PM – 5:00 PM** for cleaning)
+  * Automated prevention of overlap booking amongst users
+  * Operating hours: **From 9AM to 9PM** daily (closed **from 4PM to 5PM** for cleaning)
 
-* **Other:**
-  * **My Bookings** table with check-in/late-penalty actions and total reservations/spend summary
-  * **House Rules** page
+* **Other Features:**
+  * **My Bookings** table with a summary of all actions
+  * **Rules** page
   * **Dark / Light theme** toggle
 
 ## DATABASE
 
 ### PostgreSQL Database (`coworkspace_db.sql`)
-* **6 Normalized Tables:** `plans`, `buildings`, `spaces`, `members`, `payment_cards`, and `bookings` with `PRIMARY KEY`, `FOREIGN KEY` (`ON DELETE CASCADE`), `UNIQUE`, and `CHECK` constraints
+* **6 Normalized Tables:**
+  `plans`, `buildings`, `spaces`, `members`, `payment_cards`, and `bookings` with
+  `PRIMARY KEY`, `FOREIGN KEY` (`ON DELETE CASCADE`), `UNIQUE`, and `CHECK` constraints
+  
 ```sql
 -- 1. Membership Plans
 CREATE TABLE plans (
