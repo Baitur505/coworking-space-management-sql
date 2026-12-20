@@ -10,7 +10,7 @@
 
 * **Database:** PostgreSQL (`coworkspace_db.sql`)
 * **Database Management & ERD:** pgAdmin4
-* **Frontend:** HTML5, CSS3, Vanilla JavaScript (`index.html`)
+* **Frontend:** HTML, CSS, JS (`index.html`)
 * **Typography:** Google Fonts (`Plus Jakarta Sans` and `JetBrains Mono`)
 
 ---
