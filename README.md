@@ -202,7 +202,7 @@ DEALLOCATE safe_member_login;
 | `coworkspace_db.sql` | PostgreSQL schema, seed data, performance indexes, and SQL injection defense script |
 | `coworkspace_db_erd.png` | ER diagram |
 | `README.md` | Project overview, tools, and features |
-| :--- | :--- |
+| |
 
 ---
 
