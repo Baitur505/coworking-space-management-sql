@@ -4,6 +4,8 @@
 
 [Click here to open the web application](https://baitur505.github.io/coworking-space-management-sql/)
 
+The project was done by Baitur Boobekov (SFW-13122) as a part of Database (COM213) course taught at AUCA
+
 ---
 
 ## Tools & Technologies Used
@@ -200,6 +202,7 @@ DEALLOCATE safe_member_login;
 | `coworkspace_db.sql` | PostgreSQL schema, seed data, performance indexes, and SQL injection defense script |
 | `coworkspace_db_erd.png` | ER diagram |
 | `README.md` | Project overview, tools, and features |
+| :--- | :--- |
 
 ---
 
