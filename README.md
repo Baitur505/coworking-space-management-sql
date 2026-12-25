@@ -73,6 +73,10 @@ As a requirement of this course, I had to complete at least 19 hours of database
 
 # Database
 
+### ER Diagram
+
+![CoworkSpace ER Diagram](er_diagram/coworkspace_db_erd.png)
+
 ### PostgreSQL Database ([`coworkspace_db.sql`](coworkspace_db/coworkspace_db.sql))
 * **6 Normalized Tables:**
   `plans`, `buildings`, `spaces`, `members`, `payment_cards`, and `bookings` with
@@ -228,10 +232,6 @@ INSERT INTO bookings (member_id, space_id, booking_date, start_time, end_time, t
     (4,  2, '2026-12-20', '10:00', '12:00', 24.0,  FALSE, 'MASTERCARD •••• 9021', 'CANCELLED'),
     (8,  6, '2026-12-20', '17:00', '21:00', 57.0,  FALSE, 'VISA •••• 8899',       'CONFIRMED');
 ```
-
-### ER Diagram
-
-![CoworkSpace ER Diagram](er_diagram/coworkspace_db_erd.png)
 
 ### SQL Injection Defense
 The login query is protected from SQL injection using a prepared statement that reads the user's input as plain text rather than a command
