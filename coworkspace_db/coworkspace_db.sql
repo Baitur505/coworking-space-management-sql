@@ -27,7 +27,7 @@ CREATE TABLE spaces (
     UNIQUE (building_id, floor_number, room_number)
 );
 
--- 4. Members (password_hash removed)
+-- 4. Members
 CREATE TABLE members (
     member_id       SERIAL PRIMARY KEY,
     first_name      VARCHAR(60) NOT NULL,
@@ -91,7 +91,8 @@ INSERT INTO spaces (building_id, floor_number, room_number, space_type, hourly_r
     (2, 2, 'Room 208', 'ROOM', 10, '1 Gbps Fiber Wi-Fi, Ergonomic Chair, 27" 4K Monitor, Glass Whiteboard'),
     (2, 3, 'Room 301', 'ROOM', 15, '1 Gbps Fiber Wi-Fi, Ergonomic Chair, 4K Smart Display, Acoustic Soundproofing');
 
--- Sample Dataset: 10 Members (MCU Actors)
+-- Sample dataset (fictional):
+-- Members
 INSERT INTO members (first_name, last_name, email, birthday, gender, plan_id, plan_expiry, wallet_balance) VALUES
     ('Robert',    'Downey',      'rdj@gmail.com',            '1965-04-04', 'M', 3, '2027-02-14', 210),
     ('Scarlett',  'Johansson',   'scarlett.j@mail.ru',       '1984-11-22', 'F', 2, '2027-01-13', 85),
@@ -104,18 +105,18 @@ INSERT INTO members (first_name, last_name, email, birthday, gender, plan_id, pl
     ('Vanessa',   'Kirby',       'vanessa.kirby@gmail.com',  '1988-04-18', 'F', 1, '2027-01-25', 50),
     ('Mark',      'Ruffalo',     'mark.ruffalo@gmail.com',   '1967-11-22', 'M', 2, '2027-02-05', 60);
 
--- Sample Dataset: 8 Linked Payment Cards (members 6 & 9 have none for LEFT JOIN demo)
+-- Linked payment cards
 INSERT INTO payment_cards (member_id, network, last_4_digits, expiry_date, available_funds) VALUES
     (1,  'VISA',       '4242', '09/28', 1500),
     (2,  'MASTERCARD', '5510', '11/27', 420),
     (3,  'VISA',       '1188', '04/28', 180),
     (4,  'MASTERCARD', '9021', '07/29', 950),
-    (5,  'VISA',       '3344', '12/26', 75),
+    (5,  'VISA',       '3344', '12/26', 75),a
     (7,  'MASTERCARD', '6677', '03/28', 310),
     (8,  'VISA',       '8899', '08/29', 800),
     (10, 'MASTERCARD', '2468', '05/28', 260);
 
--- Sample Dataset: 14 Bookings across both branches, all floors & statuses
+-- Bookings across both branches, all floors & statuses
 INSERT INTO bookings (member_id, space_id, booking_date, start_time, end_time, total_cost, penalty_applied, payment_method, status) VALUES
     (1,  3, '2026-12-14', '09:00', '12:00', 42.8,  FALSE, 'VISA •••• 4242',       'COMPLETED'),
     (2,  2, '2026-12-14', '13:00', '15:00', 24.0,  FALSE, 'MASTERCARD •••• 5510', 'COMPLETED'),
