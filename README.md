@@ -67,13 +67,13 @@ As a requirement of this course, I had to complete at least 19 hours of database
   * Operating hours: **From 9AM to 9PM** daily (closed **from 4PM to 5PM** for cleaning)
 
 * **Other Features:**
-  * **My Bookings** table with a summary of all actions
-  * **Rules** page
-  * **Dark / Light theme** toggle
+  * `My Bookings` table with a summary of all actions
+  * `Rules` page
+  * `Dark` / `Light` theme toggle
 
 ## DATABASE
 
-### PostgreSQL Database (`coworkspace_db.sql`)
+### PostgreSQL Database ([`coworkspace_db.sql`](coworkspace_db.sql)) 
 * **6 Normalized Tables:**
   `plans`, `buildings`, `spaces`, `members`, `payment_cards`, and `bookings` with
   `PRIMARY KEY`, `FOREIGN KEY` (`ON DELETE CASCADE`), `UNIQUE`, and `CHECK` constraints
