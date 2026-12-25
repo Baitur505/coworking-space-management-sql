@@ -2,8 +2,6 @@
 
 This project is a coworking space management system designed for two fictional branches (`142 Chuy Ave` and `88 Manas Ave`) located in Bishkek, Kyrgyzstan (though the used currency is USD). It combines a normalized **PostgreSQL** database with a **HTML/CSS/JS** web application where users can log in or sign up, link a payment card, select a membership plan, and book rooms across several floors of the already mentioned building addresses
 
-[Click here to open the web application](https://baitur505.github.io/coworking-space-management-sql/)
-
 The project was done by Baitur Boobekov (SFW-13122) as a part of Database (COM213) course taught at AUCA
 
 ---
