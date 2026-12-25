@@ -250,31 +250,31 @@ DEALLOCATE safe_member_login;
 
 # Demo Queries & Results
 
-### 1. View all members
+### [1. View all members](coworkspace_db/screenshots/query_1.png)
 ![Query 1 - View all members](coworkspace_db/screenshots/query_1.png)
 
-### 2. Members with a wallet balance greater than $20
+### [2. Members with a wallet balance greater than $20](coworkspace_db/screenshots/query_2.png)
 ![Query 2 - Wallet balance greater than $20](coworkspace_db/screenshots/query_2.png)
 
-### 3. List all rooms sorted by hourly rate
+### [3. List all rooms sorted by hourly rate](coworkspace_db/screenshots/query_3.png)
 ![Query 3 - Rooms sorted by hourly rate](coworkspace_db/screenshots/query_3.png)
 
-### 4. Rooms priced between $10 and $15 per hour
+### [4. Rooms priced between $10 and $15 per hour](coworkspace_db/screenshots/query_4.png)
 ![Query 4 - Rooms priced between $10 and $15](coworkspace_db/screenshots/query_4.png)
 
-### 5. Members whose email ends with @gmail.com
+### [5. Members whose email ends with @gmail.com](coworkspace_db/screenshots/query_5.png)
 ![Query 5 - Gmail members](coworkspace_db/screenshots/query_5.png)
 
-### 6. Members with their active subscription plan name and monthly fee
+### [6. Members with their active subscription plan name and monthly fee](coworkspace_db/screenshots/query_6.png)
 ![Query 6 - Members and plans](coworkspace_db/screenshots/query_6.png)
 
-### 7. Members without a linked payment method
+### [7. Members without a linked payment method](coworkspace_db/screenshots/query_7.png)
 ![Query 7 - Members without payment card](coworkspace_db/screenshots/query_7.png)
 
-### 8. Total number of members on each plan
+### [8. Total number of members on each plan](coworkspace_db/screenshots/query_8.png)
 ![Query 8 - Member count per plan](coworkspace_db/screenshots/query_8.png)
 
-### 9. Members who have spent more than the average booking cost
+### [9. Members who have spent more than the average booking cost](coworkspace_db/screenshots/query_9.png)
 ![Query 9 - Above average spenders](coworkspace_db/screenshots/query_9.png)
 
 ---
