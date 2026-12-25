@@ -28,17 +28,17 @@ As a requirement of this course, I had to complete at least 19 hours of database
 
 ### Web Application (`index.html`)
 * **Authentication & Verification:**
-  * Log In / Sign Up screen first, with automatic reset to Log In after logging out
-  * Strict name validation (letters only)
-  * MM/DD/YYYY birthday formatting
+  * `Log In` / `Sign Up` screen first, with automatic reset to Log In after logging out
+  * Strict name validation
+  * `MM/DD/YYYY` birthday formatting
   * Default password strength meter
-  * *Cloudflare* anti-bot verification check
+  * Cloudflare anti-bot verification check
   * 6-digit Gmail One-time code 2-step verification
   
 * **Membership Plans & Access Control:**
-  * **Starter ($30.0/mo):** Best for students — access to standard desks and room bookings. Third floor rooms are unavailable for this plan
-  * **Growth ($65.0/mo):** Best for daily work — 5 meeting room hours per month and access to 4K monitors
-  * **Enterprise ($100.0/mo):** Best for developers — 15 meeting room hours per month, assigned personal locker, and priority booking.
+  * **Starter ($30/mo):** Best for students — access to standard desks and room bookings. Third floor rooms are unavailable for this plan
+  * **Growth ($65/mo):** Best for daily work — 5 meeting room hours per month and access to 4K monitors
+  * **Enterprise ($100/mo):** Best for developers — 15 meeting room hours per month, assigned personal locker, and priority booking.
   * Includes a **confirmation message** before switching active plans
   
 * **Payments & Profile Menu:**
