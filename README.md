@@ -247,35 +247,52 @@ DEALLOCATE safe_member_login;
 
 # Demo queries and their results
 
-### 1. View all members
-![View all members](coworkspace_db/screenshots/query_1.png)
+## Demo Queries & Results
 
-### 2. Members with a wallet balance greater than $20
-![Wallet balance greater than $20](coworkspace_db/screenshots/query_2.png)
+<h3 align="center">1. View all members</h3>
+<p align="center">
+  <img src="coworkspace_db/screenshots/query_1.png" alt="Query 1 - View all members">
+</p>
+
+<h3 align="center">2. Members with a wallet balance greater than $20</h3>
+<p align="center">
+  <img src="coworkspace_db/screenshots/query_2.png" alt="Query 2 - Wallet balance greater than $20">
+</p>
 
 <h3 align="center">3. List all rooms sorted by hourly rate</h3>
-
 <p align="center">
   <img src="coworkspace_db/screenshots/query_3.png" alt="Query 3 - Rooms sorted by hourly rate">
 </p>
 
-### 4. Rooms priced between $10 and $15 per hour
-![Rooms priced between $10 and $15](coworkspace_db/screenshots/query_4.png)
+<h3 align="center">4. Rooms priced between $10 and $15 per hour</h3>
+<p align="center">
+  <img src="coworkspace_db/screenshots/query_4.png" alt="Query 4 - Rooms priced between $10 and $15">
+</p>
 
-### 5. Members whose email ends with @gmail.com
-![Gmail members](coworkspace_db/screenshots/query_5.png)
+<h3 align="center">5. Members whose email ends with @gmail.com</h3>
+<p align="center">
+  <img src="coworkspace_db/screenshots/query_5.png" alt="Query 5 - Gmail members">
+</p>
 
-### 6. Members with their active subscription plan name and monthly fee
-![Members and plans](coworkspace_db/screenshots/query_6.png)
+<h3 align="center">6. Members with their active subscription plan name and monthly fee</h3>
+<p align="center">
+  <img src="coworkspace_db/screenshots/query_6.png" alt="Query 6 - Members and plans">
+</p>
 
-### 7. Members without a linked payment method
-![Members without payment card](coworkspace_db/screenshots/query_7.png)
+<h3 align="center">7. Members without a linked payment method</h3>
+<p align="center">
+  <img src="coworkspace_db/screenshots/query_7.png" alt="Query 7 - Members without payment card">
+</p>
 
-### 8. Total number of members on each plan
-![Member count per plan](coworkspace_db/screenshots/query_8.png)
+<h3 align="center">8. Total number of members on each plan</h3>
+<p align="center">
+  <img src="coworkspace_db/screenshots/query_8.png" alt="Query 8 - Member count per plan">
+</p>
 
-### 9. Members who have spent more than the average booking cost
-![Above average spenders](coworkspace_db/screenshots/query_9.png)
+<h3 align="center">9. Members who have spent more than the average booking cost</h3>
+<p align="center">
+  <img src="coworkspace_db/screenshots/query_9.png" alt="Query 9 - Above average spenders">
+</p>
 
 ---
 
