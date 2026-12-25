@@ -252,8 +252,6 @@ DEALLOCATE safe_member_login;
 
 ---
 
-~ ajajajaj
-
 # Demo Queries & Results
 
 ### 1. View all members
