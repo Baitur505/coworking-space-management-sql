@@ -71,7 +71,7 @@ As a requirement of this course, I had to complete at least 19 hours of database
   * `Rules` page
   * `Dark` / `Light` theme toggle
 
-## DATABASE
+# DATABASE
 
 ### PostgreSQL Database ([`coworkspace_db.sql`](coworkspace_db/coworkspace_db.sql))
 * **6 Normalized Tables:**
