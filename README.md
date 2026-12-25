@@ -283,7 +283,7 @@ DEALLOCATE safe_member_login;
 
 | File | Description |
 | :--- | :--- |
-| [**`index.html`**](https://baitur505.github.io/coworking-space-management-sql/) ([Demo](https://baitur505.github.io/coworking-space-management-sql/)) | Web application |
+| [**`index.html`**](https://baitur505.github.io/coworking-space-management-sql/) ((https://baitur505.github.io/coworking-space-management-sql/)) | Web application |
 | [**`coworkspace_db.sql`**](coworkspace_db/coworkspace_db.sql) | PostgreSQL schema, seed data, performance indexes, and SQL injection defense script |
 | [**`coworkspace_db_erd.png`**](er_diagram/coworkspace_db_erd.png) | ER diagram |
 | **`README.md`** | Project overview, tools, and features |
