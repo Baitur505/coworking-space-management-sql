@@ -26,7 +26,7 @@ As a requirement of this course, I had to complete at least 19 hours of database
 
 ## Features
 
-### Web Application ([`Web Application`](index.html))
+### Web Application ([Demo](https://baitur505.github.io/coworking-space-management-sql/))
 * **Authentication & Verification:**
   * `Log In` / `Sign Up` screen first, with automatic reset to Log In after logging out
   * Strict name validation
