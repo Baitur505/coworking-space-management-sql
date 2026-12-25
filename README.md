@@ -11,7 +11,7 @@ The project was done by Baitur Boobekov (SFW-13122) as a part of Database (COM21
 ## Oracle University Learning Certificate
 
 As a requirement of this course, I had to complete at least 19 hours of courses related to databases at Oracle Academy website. I have attached a pdf-file below that confirms the successful completion of courses provided by Oracle Academy and StrategEast
-[![Progress & History Report](oracle_certifications/progress_n_history_preview.png)](oracle_certifications/progress_n_history.pdf)
+[![Progress & History Report](oracle_certifications/progress_n_history.png)](oracle_certifications/progress_n_history.pdf)
 
 ---
 
