@@ -245,6 +245,37 @@ EXECUTE safe_member_login(''' OR ''1''=''1');
 DEALLOCATE safe_member_login;
 ```
 
+# Demo queries and their results
+
+### 1. View all members
+![View all members](coworkspace_db/screenshots/query_1.png)
+
+### 2. Members with a wallet balance greater than $20
+![Wallet balance greater than $20](coworkspace_db/screenshots/query_2.png)
+
+### 3. List all rooms sorted by hourly rate
+![Rooms sorted by hourly rate](coworkspace_db/screenshots/query_3.png)
+
+### 4. Rooms priced between $10 and $15 per hour
+![Rooms priced between $10 and $15](coworkspace_db/screenshots/query_4.png)
+
+### 5. Members whose email ends with @gmail.com
+![Gmail members](coworkspace_db/screenshots/query_5.png)
+
+### 6. Members with their active subscription plan name and monthly fee
+![Members and plans](coworkspace_db/screenshots/query_6.png)
+
+### 7. Members without a linked payment method
+![Members without payment card](coworkspace_db/screenshots/query_7.png)
+
+### 8. Total number of members on each plan
+![Member count per plan](coworkspace_db/screenshots/query_8.png)
+
+### 9. Members who have spent more than the average booking cost
+![Above average spenders](coworkspace_db/screenshots/query_9.png)
+
+---
+
 1. **`PREPARE`:** PostgreSQL parses and compiles the SQL query template before any user input is introduced. The `$1` placeholder strictly tells the database to expect a single data value—never executable SQL code
 2. **`EXECUTE`:** When a malicious payload like `' OR '1'='1` is passed into `$1`, PostgreSQL treats the entire string as a literal email address to search for. Because it cannot alter the logic of query, the attack is completely neutralized
 3. **`DEALLOCATE`:** Releases the prepared statement from the database session memory once the query is finished
