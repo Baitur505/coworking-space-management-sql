@@ -294,6 +294,8 @@ DEALLOCATE safe_member_login;
 
 1. **Web Application:** [Click here to open the web application](https://baitur505.github.io/coworking-space-management-sql/)
 
+> **Note:** It is not connected to the database, hence why any changes made in the app are stored locally in your browser rather than in the database
+
 2. **Database:**
    * Open pgAdmin4
    * Create a new database named **`coworkspace_db`**
