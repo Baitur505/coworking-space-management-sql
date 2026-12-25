@@ -36,17 +36,17 @@ As a requirement of this course, I had to complete at least 19 hours of database
   * 6-digit e-mail one-time code 2-step verification
   
 * **Membership Plans & Access Control:**
-  * `**Starter ($30/mo):**` Best for students — access to standard desks and room bookings. Third floor rooms are unavailable for this plan
-  * `**Growth ($65/mo):**` Best for daily work — 5 meeting room hours per month and access to 4K monitors
-  * `**Enterprise ($100/mo):**` Best for developers — 15 meeting room hours per month, assigned personal locker, and priority booking.
+  * **Starter ($30/mo):** Best for students — access to standard desks and room bookings. Third floor rooms are unavailable for this plan
+  * **Growth ($65/mo):** Best for daily work — 5 meeting room hours per month and access to 4K monitors
+  * **Enterprise ($100/mo):** Best for developers — 15 meeting room hours per month, assigned personal locker, and priority booking.
   * Includes a **confirmation message** before switching active plans
   
 * **Payments & Profile Menu:**
-  * Card linking with *VISA / MASTERCARD* detection
+  * Card linking with `VISA` / `MASTERCARD` detection
   * 16-digit validation
-  * MM/YY expiry
-  * 3-digit CVV
-  * Available funds check.
+  * `MM/YY` expiry
+  * 3-digit `CVV`
+  * Available funds check
   * Wallet balance top-up, cash at reception option, and single-decimal dollar formatting
   
 * **Profile Menu:**
@@ -56,13 +56,13 @@ As a requirement of this course, I had to complete at least 19 hours of database
   * Balance summary
   
 * **Interactive Multi-Week Schedule:**
-  * Two separate branches (*142 Chuy Ave* & *88 Manas Ave*) with rooms on three different floors (Floor 1 - 3)
+  * Two separate branches (`142 Chuy Ave` & `88 Manas Ave`) with rooms on three different floors (`Floor 1 - 3`)
   * Room feature popovers and a side-by-side comparison option
   * One hour intervals between bookings
-  * 5% automatic discount** for bookings of 3+ hours straight
-  * 70% of the cost late penalty for being late for 15 minutes or more
+  * `5%` automatic discount** for bookings of 3+ hours straight
+  * `70%` of the cost late penalty for being late for 15 minutes or more
   * 14 days in advance booking limit
-  * 21 hours/week cap
+  * 21 hours per week limit
   * Automated prevention of overlap booking amongst users
   * Operating hours: **From 9AM to 9PM** daily (closed **from 4PM to 5PM** for cleaning)
 
