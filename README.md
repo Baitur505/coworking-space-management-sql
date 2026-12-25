@@ -244,6 +244,10 @@ PREPARE safe_member_login (VARCHAR) AS
 EXECUTE safe_member_login(''' OR ''1''=''1');
 DEALLOCATE safe_member_login;
 ```
+1. **`PREPARE`:** PostgreSQL parses and compiles the SQL query template before any user input is introduced. The `$1` placeholder strictly tells the database to expect a single data value—never executable SQL code
+2. **`EXECUTE`:** When a malicious payload like `' OR '1'='1` is passed into `$1`, PostgreSQL treats the entire string as a literal email address to search for. Because it cannot alter the logic of query, the attack is completely neutralized
+3. **`DEALLOCATE`:** Releases the prepared statement from the database session memory once the query is finished
+
 # Demo Queries & Results
 
 ### 1. View all members
@@ -272,12 +276,6 @@ DEALLOCATE safe_member_login;
 
 ### 9. Members who have spent more than the average booking cost
 ![Query 9 - Above average spenders](coworkspace_db/screenshots/query_9.png)
-
----
-
-1. **`PREPARE`:** PostgreSQL parses and compiles the SQL query template before any user input is introduced. The `$1` placeholder strictly tells the database to expect a single data value—never executable SQL code
-2. **`EXECUTE`:** When a malicious payload like `' OR '1'='1` is passed into `$1`, PostgreSQL treats the entire string as a literal email address to search for. Because it cannot alter the logic of query, the attack is completely neutralized
-3. **`DEALLOCATE`:** Releases the prepared statement from the database session memory once the query is finished
 
 ---
 
