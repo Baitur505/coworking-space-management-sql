@@ -73,7 +73,7 @@ As a requirement of this course, I had to complete at least 19 hours of database
 
 ## DATABASE
 
-### PostgreSQL Database ([`coworkspace_db.sql`](coworkspace_db.sql)) 
+### PostgreSQL Database ([`coworkspace_db.sql`](coworkspace_db/coworkspace_db.sql))
 * **6 Normalized Tables:**
   `plans`, `buildings`, `spaces`, `members`, `payment_cards`, and `bookings` with
   `PRIMARY KEY`, `FOREIGN KEY` (`ON DELETE CASCADE`), `UNIQUE`, and `CHECK` constraints
