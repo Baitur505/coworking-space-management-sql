@@ -283,9 +283,9 @@ DEALLOCATE safe_member_login;
 
 | File | Description |
 | :--- | :--- |
-| `index.html` | Web application |
-| `coworkspace_db.sql` | PostgreSQL schema, seed data, performance indexes, and SQL injection defense script |
-| `coworkspace_db_erd.png` | ER diagram |
+| [`index.html`](index.html) | Web application |
+| [`coworkspace_db.sql`](coworkspace_db/coworkspace_db.sql) | PostgreSQL schema, seed data, performance indexes, and SQL injection defense script |
+| [`coworkspace_db_erd.png`](er_diagram/coworkspace_db_erd.png) | ER diagram |
 | `README.md` | Project overview, tools, and features |
 
 ---
