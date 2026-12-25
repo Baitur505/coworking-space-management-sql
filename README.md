@@ -253,8 +253,11 @@ DEALLOCATE safe_member_login;
 ### 2. Members with a wallet balance greater than $20
 ![Wallet balance greater than $20](coworkspace_db/screenshots/query_2.png)
 
-### 3. List all rooms sorted by hourly rate
-![Rooms sorted by hourly rate](coworkspace_db/screenshots/query_3.png)
+<h3 align="center">3. List all rooms sorted by hourly rate</h3>
+
+<p align="center">
+  <img src="coworkspace_db/screenshots/query_3.png" alt="Query 3 - Rooms sorted by hourly rate">
+</p>
 
 ### 4. Rooms priced between $10 and $15 per hour
 ![Rooms priced between $10 and $15](coworkspace_db/screenshots/query_4.png)
