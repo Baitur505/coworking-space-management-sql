@@ -245,9 +245,7 @@ EXECUTE safe_member_login(''' OR ''1''=''1');
 DEALLOCATE safe_member_login;
 ```
 
-# Demo queries and their results
-
-## Demo Queries & Results
+<h1 align="center">Demo queries and their results</h1>
 
 <h3 align="center">1. View all members</h3>
 <p align="center">
