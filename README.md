@@ -8,7 +8,7 @@ The project was done by Baitur Boobekov (SFW-13122) as a part of Database (COM21
 
 ---
 
-## Oracle University Learning Certificate
+# Oracle University Learning Certificate
 
 As a requirement of this course, I had to complete at least 19 hours of database-related courses at Oracle MyLearn website by December 26th. I have attached a pdf-file below that confirms that I successfully completed all of the requirements by the specific date
 [![Progress & History Report](oracle_certifications/progress_n_history.png)](oracle_certifications/progress_n_history.pdf)
@@ -71,7 +71,7 @@ As a requirement of this course, I had to complete at least 19 hours of database
   * `Rules` page
   * `Dark` / `Light` theme toggle
 
-# DATABASE
+# Database
 
 ### PostgreSQL Database ([`coworkspace_db.sql`](coworkspace_db/coworkspace_db.sql))
 * **6 Normalized Tables:**
